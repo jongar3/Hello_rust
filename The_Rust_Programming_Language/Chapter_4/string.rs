@@ -16,7 +16,7 @@ fn main(){
     let mut s = String::from("hello");
 
     // If inmutable references exist, we cannot create a mutable reference 
-    //although the mutable reference is created after the inmutable references are no longer used.
+    //although the mutable reference can be created after the inmutable references if they are no longer used.
     let r1 = &s; // no problem
     let r2 = &s; // no problem
     println!("{r1} and {r2}");
@@ -31,7 +31,7 @@ fn calculate_length(s: String) -> (String, usize) {
 
     (s, length) 
     //If we define a string in the fuction and then return it, the ownership
-    //of the string will be moved to the calling function, so it will b<e available.
+    //of the string will be moved to the calling function, so it will be available.
 }
 
 fn calculate_lenght_by_reference(s: &String) -> usize { //with reference the function borrows the value 
