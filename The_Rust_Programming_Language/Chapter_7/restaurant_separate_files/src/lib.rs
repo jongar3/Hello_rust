@@ -1,0 +1,10 @@
+mod front_of_house;
+
+pub use crate::front_of:house::hosting;
+
+
+
+
+pub fn eat_at_restaurant() {
+
+}
